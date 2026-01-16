@@ -1,0 +1,31 @@
+{
+	"name": "remug",
+	"version": "0.1.0",
+	"description": "Node.js REMmote DebUGger - Debug your Node.js applications from anywhere in the world",
+	"packageManager": "yarn@4.6.0",
+	"type": "module",
+	"bin": "./dist/index.js",
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsc",
+		"prepublishOnly": "npm run build"
+	},
+	"keywords": [
+		"node",
+		"debugger",
+		"remote-debugging",
+		"docker",
+		"tunnel",
+		"pinggy"
+	],
+	"license": "MIT",
+	"dependencies": {
+		"@pinggy/pinggy": "^0.3.2"
+	},
+	"devDependencies": {
+		"@types/node": "^25.0.9",
+		"typescript": "^5.9.3"
+	}
+}
