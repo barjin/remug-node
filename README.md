@@ -120,7 +120,7 @@ Press Ctrl+C to stop the debugger and exit.
 ```
 
 2. Run the SSH tunnel command from the output
-3. Press F5 or click "Run and Debug" → "Attach to Remote Docker"
+3. Press F5 or click "Run and Debug" → "Attach to Remote"
 
 ## Requirements
 

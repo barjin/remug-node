@@ -1,6 +1,6 @@
 {
 	"name": "remug",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Node.js REMmote DebUGger - Debug your Node.js applications from anywhere in the world",
 	"packageManager": "yarn@4.6.0",
 	"type": "module",
@@ -10,7 +10,8 @@
 	],
 	"scripts": {
 		"build": "tsc",
-		"prepublishOnly": "npm run build"
+		"prepublishOnly": "npm run build",
+		"format": "npx @biomejs/biome format --write"
 	},
 	"keywords": [
 		"node",
